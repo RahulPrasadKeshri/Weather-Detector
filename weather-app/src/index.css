@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ☁ Clouds */
+.cloud {
+  opacity: 0.7;
+}
+
+/* 🌧 Rain drops */
+.rain::before,
+.rain::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 2px;
+  height: 20px;
+  background: rgba(255, 255, 255, 0.6);
+  animation: rain 0.8s linear infinite;
+}
+
+.rain::before {
+  left: 20%;
+  animation-delay: 0s;
+}
+.rain::after {
+  left: 60%;
+  animation-delay: 0.4s;
+}
+
+/* ❄ Snowflakes */
+.snow::before,
+.snow::after {
+  content: "❄";
+  position: absolute;
+  top: 0;
+  font-size: 1.5rem;
+  color: white;
+  animation: snow 12s linear infinite;
+}
+
+.snow::before {
+  left: 30%;
+  animation-delay: 0s;
+}
+.snow::after {
+  left: 70%;
+  animation-delay: 3s;
+}
